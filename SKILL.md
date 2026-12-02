@@ -9,6 +9,10 @@ Build a reliable, navigable knowledge base that an AI agent can retrieve and use
 
 Do not use it for a quick factual lookup, a one-off answer, simple file cleanup, or one small knowledge record. When a narrower specialist skill can complete the whole assignment, use that instead.
 
+## Destination-specific Capture Rules
+
+Follow the destination's approved routing, field and identity rules for authorized database outputs. If it permits lightweight source captures without record codes, do not impose a code or unavailable wiki stage on those captures. A substantive map, collection, synthesis or entity record follows its own destination's requirements. Preserve source captures and source links when creating an authorized derivative; a citation alone does not relocate a source.
+
 ## Establish the Assignment
 
 Identify:
