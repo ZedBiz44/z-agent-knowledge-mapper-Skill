@@ -10,6 +10,17 @@ Date: 2026-08-20 | Agent: Cody | Status: Release Candidate | Pilot Pending
 
 It supports OpenClaw and Hermes from one canonical skill. Platform differences live in small adapters; the research and knowledge architecture do not fork.
 
+## When to Use and Action Limits
+
+Use this skill to build or refresh a broad, source-backed knowledge map. Do not use it for a quick factual answer or a single small capture. Keep secrets out of knowledge records; obtain approval for destructive changes, wider access and deployment. Preserve the release and privacy gates below.
+
+## Maintained Notion SOP
+
+- [z-agent-knowledge-mapper-Skill-SOP](https://app.notion.com/p/3c2a3e33d581808085cfc145361baf2e)
+
+Notion maintains the operating SOP; this repository maintains the skill files and supporting resources. Read the complete current skill folder, including the references required by the task. GitHub publication does not prove installation or a live runtime test.
+
+
 ## What Makes It Different
 
 - It maps a broad domain rather than creating one isolated knowledge record.
